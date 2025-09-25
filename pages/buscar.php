@@ -1,7 +1,7 @@
 <?php
 $mensagem = "";
 $dados = [];
-
+// Nome da dupla: Mônica e Carlla
 // Entrada
 $capital = filter_input(INPUT_GET, "capitalBuscada", FILTER_SANITIZE_SPECIAL_CHARS);
 
@@ -80,3 +80,4 @@ if (!isset($capital) || strlen($capital) < 2) {
 
 </body>
 </html>
+
